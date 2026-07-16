@@ -1,8 +1,5 @@
 # Global-Logistics-Root-Cause-Intelligence
 An Enterprise Decision Intelligence Platform that analyzes logistics operations to identify root causes of delays, recover profit margins, and generate AI-powered business insights using SQL, Python, Power BI, and Generative AI.
-# Global Logistics Root Cause & Margin Recovery Intelligence
-
-Global Logistics Root Cause & Margin Recovery Intelligence is an Enterprise Decision Intelligence Platform designed to help logistics companies identify operational inefficiencies, detect the root causes of delivery delays, and recover lost business margins through data-driven insights.
 
 The project combines SQL, Python, Power BI, and AI-powered business insights to transform raw logistics data into actionable recommendations for decision-makers.
 
